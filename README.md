@@ -44,6 +44,10 @@ AI! It's a testament to how AI should only be used as a tool, and traditional
 human engineering often produces better results. AI should never replace an
 engineer - only assist. In this case, it did neither. :P
 
+Why did I add this section? Because I think it's important to be transparent
+with your use of AI. Not because of any projects using it - just because of
+transparency. :)
+
 ## Credit
 
 Massive shoutout to [@Jimk72](https://github.com/Jimk72) for making IMM! It's
